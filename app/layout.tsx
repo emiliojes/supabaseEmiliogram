@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Suplatzigram",
-  description: "App inspirada en Instagram - Curso de Supabase de Platzi",
+  title: "Emiliogram",
+  description: "Emiliogram — app inspirada en Instagram (Supabase)",
 };
 
 export default function RootLayout({
